@@ -49,7 +49,7 @@ I'm always on the lookout for new challenges and knowledge. My current learning 
 Feel free to connect with me if you're interested in C/C#, game development, UI/UX design, 3D modeling, graphic design, or just want to chat about tech!
 
 -   🔗(https://www.facebook.com/mohammadyousuf.uddin.90)
--   📧 yu0233455677899@gmail.com
--   🐦 (https://x.com/Yousuf_gg)
+-   📧 uddin241-40-089@diu.edu.bd
+-   🐦 (https://www.instagram.com/its_deadsir)
 
 ---
